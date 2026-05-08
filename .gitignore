@@ -1,0 +1,6 @@
+# Ignore the massive downloaded dependencies folder
+node_modules/
+
+# Ignore secret API keys (never upload these!)
+.env
+src/.env
